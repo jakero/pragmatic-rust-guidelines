@@ -62,7 +62,7 @@ Choose and inspect the relevant part file based on your current task:
 
 ## Source Revision
 - Repository: https://github.com/microsoft/rust-guidelines
-- Incorporated revision: [`19723b30aadf1854fef6a56c2da2395dc03255c1`](https://github.com/microsoft/rust-guidelines/commit/19723b30aadf1854fef6a56c2da2395dc03255c1)
-- Revision committed at: 2026-09-25T14:11:14+02:00
-- Guidelines tree: `61c407fa73abcc498066e05a17bef134cf733728`
+- Incorporated revision: [`28f83063c12243ff21247bf19f7d746328b5c293`](https://github.com/microsoft/rust-guidelines/commit/28f83063c12243ff21247bf19f7d746328b5c293)
+- Revision committed at: 2026-11-30T14:35:41+01:00
+- Guidelines tree: `c971bfef488a9aaa87148c572f7ea152826fd697`
 - License: MIT License (see [`LICENSE.md`](LICENSE.md) for full copyright and permission notice)
